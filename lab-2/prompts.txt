@@ -1,0 +1,13 @@
+Lab 2. Weak prompt against the FACTS brief. Prompts to copy
+
+===== Step 1. Run the weak prompt =====
+
+Analyse these results.
+
+===== Step 3. Run the FACTS brief =====
+
+F (files): Use only the attached results PDF, Statement 2, consolidated.
+A (ask): Compare Q4 FY26 with Q4 FY25.
+C (conditions): Amounts in Rs lakh. EBITDA = revenue from operations less materials, employee cost and other expenses. It excludes other income. If a figure is missing, write NA. Use no outside data.
+T (template): One table with revenue from operations, EBITDA, EBITDA margin and net profit, for both quarters, with the change. Then three bullets of comment.
+S (show proof): Give the page for every figure. Show the EBITDA working for both quarters. End with a list of anything you are unsure of.

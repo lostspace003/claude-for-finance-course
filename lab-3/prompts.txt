@@ -1,0 +1,24 @@
+Lab 3. From annual report to a clean, tied workbook. Prompts to copy
+
+===== Step 1. Attach the report and ask an easy question =====
+
+Before we start: which pages hold the consolidated statements, and in what unit? Which page has standalone figures?
+
+===== Step 2. Run the extraction brief =====
+
+F (files): Use the attached annual report, pages 6 to 8 only. These are the consolidated statements. For the FY2023-24 column, use the attached CSV.
+A (ask): Copy the balance sheet, the statement of profit and loss and the cash flow statement into one Excel workbook, one sheet each. The cash flow has two years only.
+C (conditions): Rs crore. Keep the company's own line names. Do not combine or skip a line. If a figure is missing, write NA.
+T (template): Columns: line, FY2023-24, FY2024-25, FY2025-26, page. Typed figures in blue. Every total and subtotal must be a formula. Name the file marigold-statements.xlsx.
+S (show proof): Add a sheet called Tie-outs with these checks for FY2024-25 and FY2025-26. Each check is a formula, with OK or CHECK beside it:
+1. Total assets less total equity and liabilities.
+2. Closing cash in the cash flow less cash in the balance sheet.
+3. Opening other equity plus profit less dividend, less closing other equity.
+4. Profit before tax in the profit and loss less the first line of the cash flow.
+5. Opening fixed assets (property, work-in-progress, intangibles) plus capex less depreciation, less closing fixed assets.
+6. Note 9 on page 11: the sum of its lines less other expenses on page 7.
+List every difference that is not zero. Do not adjust any figure to make a check pass.
+
+===== Step 5. Ask for the red flags =====
+
+Read pages 5 and 9 to 12 of the annual report. List up to six points that a careful analyst would ask about. For each point give: the fact, the figure for both years in Rs crore, the page, and one neutral question for the company. No accusations. No advice. If the report gives a reason, quote it and give the page.

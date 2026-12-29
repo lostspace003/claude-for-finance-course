@@ -1,0 +1,47 @@
+Lab 6. Build a forecast model, then try to break it. Prompts to copy
+
+===== Step 1. Read the drivers =====
+
+Explain the Assumptions sheet to me. What does cell B1 do? Which rows should a model read?
+
+===== Step 2. Build the model =====
+
+F: Use the sheets History and Assumptions in this workbook. Do not change them.
+A: Build a sheet called Model with FY2024-25 A, FY2025-26 A and five forecast years, FY2026-27 E to FY2030-31 E. Order: profit and loss, then cash flow, then balance sheet, then checks.
+C: Read every driver from the rows marked Live in Assumptions, and from the lower table there.
+- Revenue = last year x (1 + growth). Employee cost grows at its own rate. Material cost and other expenses are a % of revenue.
+- Depreciation = rate x opening fixed assets.
+- Finance costs = rate x opening (long-term borrowings + short-term borrowings + lease liabilities).
+- No exceptional items in the forecast. Tax on profit before tax.
+- Receivables = days / 365 x revenue. Inventories and payables = days / 365 x material cost. Use closing balances.
+- Dividend = payout x profit after tax of the same year.
+- Long-term loan repaid = the lower of the opening loan and the yearly repayment.
+- Short-term loan: draw enough to reach the minimum cash, or repay when there is spare cash, never below zero.
+- Other non-current assets, current investments, other current assets, lease liabilities and other current liabilities stay flat.
+- Closing cash comes from the cash flow. Never plug a number.
+T: One formula per row, copied across. Rs crore, one decimal. Show EBITDA and EBITDA margin.
+S: Two check rows: total assets less total equity and liabilities, and closing cash against the minimum. If a check fails, stop and tell me which year and why.
+
+===== Step 3, second prompt =====
+
+Show me the formula for FY2026-27 [line], with each number in it.
+
+===== Step 5. Add the DCF =====
+
+Build a sheet called DCF from Model, with live formulas.
+Free cash flow = EBIT - tax on EBIT + depreciation - capex - increase in working capital, for FY2026-27 to FY2030-31. EBIT = EBITDA - depreciation.
+Take the discount rate and the terminal growth from Assumptions. Year-end cash flows. The valuation date is 31 March 2026.
+Show: the sum of the five present values, the present value after year five, the enterprise value, net debt at 31 March 2026 (borrowings + leases - cash - current investments), the equity value, and the share of value that comes after year five.
+Then add a 3 by 3 grid of enterprise value: discount rate 11%, 12%, 13% down, terminal growth 4%, 5%, 6% across. Use ordinary formulas, not an Excel data table.
+
+===== Step 6. Try to break it =====
+
+Set all five base-case revenue growth cells to 0%. Tell me FY2030-31 revenue and both check rows. Then put back the original growth rates and confirm FY2026-27 revenue.
+
+===== Step 6, second prompt =====
+
+Double the five base-case capex cells. Tell me what happens to the short-term loan in FY2026-27 and to both check rows. Then put back the original capex and confirm the short-term loan.
+
+===== Step 7. Write the half page =====
+
+From this workbook only, write half a page for a finance manager: the enterprise value in the three scenarios, the two inputs that matter most and how much each one moves the answer, and three facts that would change the answer. Rs crore. Say that Marigold Fans is an invented company. No price target, no buy, sell or hold.

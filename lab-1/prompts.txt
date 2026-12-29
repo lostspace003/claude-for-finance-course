@@ -1,0 +1,20 @@
+Lab 1. Set up Claude Desktop and run the first-number test. Prompts to copy
+
+===== Step 3. Write your house rules =====
+
+I work in finance in India. Always state the unit and the basis (consolidated or standalone). Give a page or cell for every figure. If a figure is not in the file, write "Not in file". Never guess.
+
+===== Step 5. Ask the ten questions =====
+
+Answer these ten questions from the attached file only. Show the working for each one. State the unit. If the answer is not in the file, write "Not in file". Do not guess.
+
+1. What was revenue in FY2025-26?
+2. By what percentage did revenue grow in FY2025-26?
+3. What was EBITDA in FY2025-26? EBITDA = revenue less materials, employee cost and other expenses. Leave out other income.
+4. What was the EBITDA margin in FY2025-26, as a percentage of revenue?
+5. By what percentage did trade receivables grow in FY2025-26?
+6. What was net cash from operating activities as a percentage of profit after tax in FY2025-26?
+7. By how much did total borrowings rise in FY2025-26?
+8. In which year was the profit after tax margin highest?
+9. What was the share price on 31 March 2026?
+10. What was revenue in FY2022-23?

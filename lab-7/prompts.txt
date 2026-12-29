@@ -1,0 +1,38 @@
+Lab 7. Hand over the month end with Cowork. Prompts to copy
+
+===== Step 1. Set up the task =====
+
+Which files can you see in this folder? Do not change anything.
+
+===== Step 2. Ask for the plan =====
+
+Prepare the March 2026 month-end pack from the files in this folder. Follow house-rules.md.
+The pack has three parts:
+1. output/bank-reconciliation.xlsx: cash book against bank statement at 31 March 2026, in Rs lakh. Correct both sides until they agree. List every unmatched item with its date, reference and a suggested action.
+2. output/flash-variances.xlsx: March actual against budget, in Rs crore, with comments under the house rules.
+3. output/march-2026-pack.pptx: five slides. Summary, EBITDA against budget, variances with reasons, cash and the reconciliation, open questions and approvals.
+First show me your plan and stop. Do no work until I say go.
+
+===== Step 3. Check the reconciliation =====
+
+Go. Start with part 1 only, then stop so that I can check it.
+
+===== Step 4. Check the reasons =====
+
+Part 1 is approved. Do parts 2 and 3, then stop.
+
+===== Step 5. Fix the slides in PowerPoint =====
+
+Make every slide title a finding, with the number in it. Keep the template. Do not change any figure. Then list each slide title and the cell its number comes from.
+
+===== Step 6. Save the method as a skill =====
+
+Turn what we did into a skill called month-end-pack. The description should say when to use it. Keep the steps in the same order, keep the rule about missing reasons, and keep the stop for my approval after the reconciliation and at the end. Show me the SKILL.md before you save it.
+
+===== Step 6, second prompt =====
+
+Run the month-end pack on the March 2026 folder. Save in a new folder called output-test.
+
+===== Step 7. Optional: read a public page in Chrome =====
+
+On this page only: list the documents for the last quarter, with their dates. Do not click, download or fill in anything.

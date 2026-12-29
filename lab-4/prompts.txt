@@ -1,0 +1,25 @@
+Lab 4. Ratios, a like-for-like margin and a one-page note. Prompts to copy
+
+===== Step 1. Start from a checked file =====
+
+Which sheets are in this workbook? Do the tie-outs pass? List any that do not.
+
+===== Step 2. Add the ratios =====
+
+F: Use the attached workbook only.
+A: Add a sheet called Ratios for FY2024-25 and FY2025-26.
+C: Use average balances for days and returns. EBITDA excludes other income. Net debt = borrowings + lease liabilities - cash - current investments. Days use 365.
+T: Rows: revenue growth, EBITDA margin, PAT margin, asset turnover, leverage, return on equity, return on capital employed, receivable days (average), receivable days (closing), inventory days, payable days, cash conversion cycle, net debt, net debt / EBITDA, interest cover, operating cash / EBITDA, operating cash / PAT, free cash flow. Inventory and payable days use material cost. Write the definition beside each row.
+S: Every ratio is a live formula that points at the statement sheets. Then show me the working for return on equity and receivable days in FY2025-26.
+
+===== Step 4. Make the margin like for like =====
+
+On page 11 of the annual report, the company says it cut its warranty estimate from 3.0% to 1.5% of revenue from 1 April 2025. Add one row to Ratios: "EBITDA margin with warranty at 3.0%". For FY2025-26, take 1.5% of revenue off EBITDA first. Keep the reported margin in its own row. Write the reason and the page beside it.
+
+===== Step 5. Write the note =====
+
+F: Use only the attached workbook. It has been checked. For what the company said, use pages 3 and 4 of the attached annual report. Bring in no other figures.
+A: Write a one-page results note for a finance manager, as a Word file called marigold-fy26-note.docx.
+C: Rs crore, consolidated. Keep "The company said" apart from "The numbers show". Neutral words. No accusations. No buy, sell or hold.
+T: A headline that states the finding. Two lines on what changed and why it matters. One table: revenue, EBITDA, EBITDA margin, profit after tax and operating cash, for two years with the change. Three drivers. A quality check on warranty, receivables and the related party. Three open questions. Sources with pages. End with: "For education. Not investment advice."
+S: In the chat, not in the note, list every figure used with its sheet and cell, or its page.

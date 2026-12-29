@@ -1,0 +1,37 @@
+Lab 5. Clean, compare and collect in Excel. Prompts to copy
+
+===== Step 1. Install and open the add-in =====
+
+List the sheets in this workbook and what each one holds. Do not change anything.
+
+===== Step 2. Clean the register =====
+
+F: Use the sheet Sales_raw. Do not change it.
+A: Make a new sheet, Sales_clean, with one row per valid invoice.
+C: Dates are written day-month-year, or year-month-day when the year comes first. Valid regions: North, South, East, West. Valid products: Breeze, Zephyr BLDC, Gale Industrial. Trim spaces and fix capitals in customer names. Remove exact duplicate invoices, keeping one. Remove rows with status Cancelled. Do not fill a missing value.
+T: Same columns, without Status, sorted by invoice number, with real dates and real numbers.
+S: Make a sheet, Clean_log, with: rows in, duplicates removed and their invoice numbers, cancelled rows removed and their invoice numbers, rows out, and the total amount of Sales_clean in Rs and in Rs crore.
+
+===== Step 3. Split the variance =====
+
+Use Budget_Q4 and Sales_clean. Make a sheet called PVM with one row per product and a total. Use live formulas.
+Price effect = (actual price - budget price) x actual units
+Volume effect = (total actual units - total budget units) x budget mix % x budget price
+Mix effect = (actual units - total actual units x budget mix %) x budget price
+Budget mix % = the product's budget units / total budget units. Actual price = actual amount / actual units.
+Show the results in Rs and in Rs crore. Add a check cell: the sum of the effects less the change in revenue. It must be zero.
+
+===== Step 4. Flex the budget =====
+
+Make a sheet called Flex from Budget_FY26 with live formulas. Columns: budget, flexed budget, actual, actual against budget, actual against flexed.
+Rows: revenue, cost of materials, employee cost, other expenses, EBITDA.
+Flex to actual revenue. Material cost moves with revenue. In other expenses, only freight (3.75% of revenue) and warranty (1.5% of revenue) move. Employee cost is fixed.
+Sign rule for every line: a plus helps profit, a minus hurts profit.
+
+===== Step 5. Age the invoices =====
+
+Make a sheet called Ageing from Open_invoices, as on 31 March 2026, with live formulas. Count days from the due date, not from the invoice date. Use the buckets and rates in Loss_rates. Columns: bucket, outstanding, of which Breezeline Retail LLP, loss rate, allowance. Add a total. Below it, show the allowance in the books (Rs 200 lakh) and the difference.
+
+===== Step 6. Audit the workbook =====
+
+Audit this workbook. List: typed numbers inside formulas on the sheets you made, any check cell that is not zero, and any change to Sales_raw, Budget_Q4, Budget_FY26, Open_invoices or Loss_rates. Do not fix anything yet.
